@@ -1,0 +1,17 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/Bilo-Medium.ttf",
+      "sha1": "6187c421d09b707ab0116f1e3b06bc58b716b39f"
+    },
+    {
+      "path": "src/assets/fonts/Bilo-Regular.ttf",
+      "sha1": "4da9bf845e1180a0484d171a36adeaccaeb77131"
+    },
+    {
+      "path": "src/assets/fonts/Bilo-Bold.ttf",
+      "sha1": "fbf7949101a09c770e6efc6a258f19412da18403"
+    }
+  ]
+}
